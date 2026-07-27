@@ -251,7 +251,7 @@ namespace SmsAuthAPI.Program
 
             var request = new Request()
             {
-                apiName = "save-user-datas",
+                apiName = "Analytics/save-user-datas",
                 body = JsonConvert.SerializeObject(data),
             };
 

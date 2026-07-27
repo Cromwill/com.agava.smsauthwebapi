@@ -29,7 +29,7 @@ namespace SmsAuthAPI.Program
 
         public async Task<Response> SendUserDatas(Request request)
         {
-            string path = $"{GetHttpPath(request.apiName)}";
+            string path = $"{GetHttpPath(request.apiName, null, api: false)}";
             OnTryConnecting(path);
 
             using (UnityWebRequest webRequest = CreateWebRequest(path, RequestType.POST, string.Empty, request.body))
